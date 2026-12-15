@@ -4,10 +4,21 @@ Bachelor of Science student at the University of Melbourne building systems soft
 
 [LinkedIn](https://www.linkedin.com/in/aarya-vivek) · [YouTube](https://www.youtube.com/@pihedron) · [Email](mailto:aarya.v.web@gmail.com)
 
-![Databricks](https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=Databricks&secondaryLabel=Gen+AI&primaryBGColor=%23ff3622&primaryTextColor=%23FFFFFF&secondaryBGColor=%238acaff&secondaryTextColor=%231b3139&primaryFontSize=12&primaryFontWeight=600&primaryLetterSpacing=2&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=900&secondaryLetterSpacing=2&secondaryFontFamily=Montserrat&secondaryTextTransform=uppercase&primaryIcon=databricks&primaryIconColor=%23FFFFFF&primaryIconSize=16&primaryIconPosition=left)
-![Power BI](https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=Microsoft&secondaryLabel=Power+BI&primaryBGColor=%23251d20&primaryTextColor=%23FFFFFF&secondaryBGColor=%23f1c911&secondaryTextColor=%23232021&primaryFontSize=12&primaryFontWeight=600&primaryLetterSpacing=2&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=900&secondaryLetterSpacing=2&secondaryFontFamily=Montserrat&secondaryTextTransform=uppercase)
+![Databricks](https://img.badges.sh/Databricks-Gen%20AI-8acaff?style=for-the-badge&labelColor=ff3622&labelTextColor=FFFFFF&messageTextColor=1b3139&labelFont=Google+Sans+Flex&messageFont=Google+Sans+Flex&labelFontWeight=600&messageFontWeight=800&letterSpacing=2&logo=databricks&logoColor=FFFFFF)
+![Power BI](https://img.badges.sh/Microsoft-Power%20BI-f1c911?style=for-the-badge&labelColor=251d20&labelTextColor=FFFFFF&messageTextColor=232021&labelFont=Google+Sans+Flex&messageFont=Google+Sans+Flex&labelFontWeight=600&messageFontWeight=800&letterSpacing=2)
 
 ## Featured Engineering
+
+### [vectored](https://github.com/hshmp/vectored)
+
+Dynamic DataFrame library for real-time analytics and reactive user interfaces in Dart.
+
+- columnar data processing
+- `typed_data` and SIMD operations
+- live column aggregations after mutation resulting in better asmyptotic performance
+- algebraic aggregation types with `Monoid`, `CommMonoid`, `CommGroup` tiers for specialised gains
+- live "group by" views featuring lazy updates
+- custom streamable 0 copy storage format with warm summaries
 
 ### [energy-forecasting](https://github.com/hshmp/energy-forecasting)
 
@@ -53,8 +64,6 @@ Education tools for the Cambridge syllabus built with SvelteKit and TypeScript.
 - explorable explanations and reactive UI built with SvelteKit and TypeScript
 - data analysis in Python, R, SQL, Power BI
 - algorithmic optimisation in C, C++, Dart
-
----
 
 ## Achievements
 
