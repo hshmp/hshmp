@@ -15,10 +15,20 @@ Dynamic DataFrame library for real-time analytics and reactive user interfaces i
 
 - columnar data processing
 - `typed_data` and SIMD operations
-- live column aggregations after mutation resulting in better asmyptotic performance
+- live column aggregations after mutation resulting in better asymptotic performance
 - algebraic aggregation types with `Monoid`, `CommMonoid`, `CommGroup` tiers for specialised gains
-- live "group by" views featuring lazy updates
+- mirror iterative segment tree for fast point updates and range queries on `Monoid`
+- live GROUP BY views featuring lazy updates
 - custom streamable 0 copy storage format with warm summaries
+
+### [fib](https://github.com/pihedron/fib)
+
+Arbitrary-precision Fibonacci number calculator in Rust computing the twenty-millionth term in under 1 second.
+
+- custom fast doubling implementation tracking Fibonacci and Lucas number state pairs
+- avoids matrix squaring overhead by exploiting Lucas number duality for large-integer arithmetic
+- handles negative indices and arbitrary-precision bigints without precision loss
+- paired with an algorithmic explainer video reaching over 50k views on [YouTube](https://www.youtube.com/watch?v=6ZyTqfFCnjg)
 
 ### [energy-forecasting](https://github.com/hshmp/energy-forecasting)
 
@@ -38,15 +48,6 @@ Real-time terminal video player written in Rust for the Windows console.
 - real-time luminance mapping to ASCII characters with 24-bit ANSI truecolor escape sequences
 - interactive playback engine with frame pacing, runtime speed adjustment, and throttled non-blocking scrubbing
 - win32 console buffer manipulation with automated window sizing and vertical font squish correction
-
-### [fib](https://github.com/pihedron/fib)
-
-Arbitrary-precision Fibonacci number calculator in Rust computing the twenty-millionth term in under 1 second.
-
-- custom fast doubling implementation tracking Fibonacci and Lucas number state pairs
-- avoids matrix squaring overhead by exploiting Lucas number duality for large-integer arithmetic
-- handles negative indices and arbitrary-precision bigints without precision loss
-- paired with an algorithmic explainer video reaching over 50k views on YouTube
 
 ### Interactive STEM Education [IGCSE Kit](https://github.com/hshmp/igcsekit) & [IGCSE Pages](https://github.com/pihedron/igcse)
 
@@ -71,3 +72,4 @@ Education tools for the Cambridge syllabus built with SvelteKit and TypeScript.
 - Microsoft Certified Power BI Data Analyst Associate PL-300 with 900+ score
 - #11 nationally in the New Zealand Informatics Competition 2024
 - Education Officer at the University of Melbourne Competitive Programming Club
+- Best First Year Award in University of Melbourne Competitive Programming Club Championship
