@@ -9,9 +9,9 @@ Bachelor of Science student at the University of Melbourne building systems soft
 
 ## Featured Engineering
 
-### [vectored](https://github.com/hshmp/vectored)
+### [vectored](https://hshmp.github.io/vectored)
 
-Dynamic DataFrame library for real-time analytics and reactive user interfaces in Dart.
+Dynamic DataFrame library for real-time analytics and reactive user interfaces in Dart published on [pub.dev](https://pub.dev/packages/vectored).
 
 - columnar data processing
 - `typed_data` and SIMD operations
